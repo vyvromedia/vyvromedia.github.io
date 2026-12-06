@@ -317,7 +317,7 @@ $('cnt').innerHTML=b(L.length+' कार्ड','Showing '+L.length+' cards');
 $('gal').innerHTML=L.map(v=>{const t=TIERS[v.ti];return `<div class="gc${v.l?' ls':''}" onclick="om('${v.id}')"><div class="im"><img src="${TH[v.id]}" alt="" loading="lazy" draggable="false"><span class="tg">${t.n}</span><span class="du">${mm(v.d)}</span><div class="play"></div></div><div class="in"><h3>${b(v.t[0],v.t[1])}</h3><div class="pr">${b(OC[v.oc][0],OC[v.oc][1])}</div></div></div>`}).join('');tilt('.gc')}
 /* modal */
 function om(id){const v=VIDS.find(x=>x.id===id),t=TIERS[v.ti],mv=$('mv');
-$('bx').classList.toggle('ls',!!v.l);mv.poster=TH[id];mv.dataset.fb='';mv.onerror=()=>{const f=mv.dataset.fb?'':vemb(id);if(f){mv.dataset.fb='1';mv.src=f;mv.play().catch(()=>{})}else mverr(id)};mv.src='videos/'+id+'.mp4';
+$('bx').classList.toggle('ls',!!v.l);mv.poster=TH[id];mv.dataset.fb='';mv.onerror=()=>{const f=mv.dataset.fb?'':vemb(id);if(f){mv.dataset.fb='1';mv.src=f;mv.play().catch(()=>{})}else mverr(id)};mv.src=id+'.mp4';
 const com=[b('आपके नाम, तारीख़, स्थान और फ़ोटो के साथ कस्टम वीडियो','Customised with your names, date, venue and photo'),b('वॉटरमार्क-रहित HD फ़ाइनल वीडियो','Watermark-free HD final video'),b('WhatsApp पर सीधी डिलीवरी','Delivered straight on WhatsApp')];
 $('dt').innerHTML=`<h3>${b(v.t[0],v.t[1])}</h3><div class="tg2"><span>${b(OC[v.oc][0],OC[v.oc][1])}</span><span>${b(LG[v.lg][0],LG[v.lg][1])}</span><span>${mm(v.d)}</span><span>${v.l?b('वाइड स्क्रीन','Widescreen'):b('वर्टिकल / स्टेटस','Vertical / Status')}</span><span>${t.n}</span></div>
 <h4>${b('इसमें क्या खास है','What is special')}</h4><p style="color:var(--mute)">${b(v.sp[0],v.sp[1])}</p>
@@ -342,7 +342,7 @@ window.open(wa(msg('Occasion: '+g('o_occ')+'\nPackage: '+TN[i]+' ('+inr(TIERS[i]
 $('fab').href=wa('Hello Vyvro Media Agency');
 /* hero video */
 const hv=$('hv');$('hb').innerHTML=HERO.map(()=>'<i></i>').join('');
-function hplay(){const hid=HERO[hk];hv.dataset.fb='';hv.poster=TH[hid];hv.onerror=()=>{const f=hv.dataset.fb?'':vemb(hid);if(f){hv.dataset.fb='1';hv.src=f;hv.play().catch(()=>{})}};hv.src='videos/'+hid+'.mp4';hv.play().catch(()=>{});[...$('hb').children].forEach((x,i)=>{x.className=i<hk?'d':'';x.style.setProperty('--p',0)})}
+function hplay(){const hid=HERO[hk];hv.dataset.fb='';hv.poster=TH[hid];hv.onerror=()=>{const f=hv.dataset.fb?'':vemb(hid);if(f){hv.dataset.fb='1';hv.src=f;hv.play().catch(()=>{})}};hv.src=hid+'.mp4';hv.play().catch(()=>{});[...$('hb').children].forEach((x,i)=>{x.className=i<hk?'d':'';x.style.setProperty('--p',0)})}
 hv.onended=()=>{hk=(hk+1)%HERO.length;hplay()};
 hv.ontimeupdate=()=>{const x=$('hb').children[hk];if(x&&hv.duration)x.firstChild;x.style.setProperty('--p',(hv.currentTime/hv.duration))};
 hplay();
