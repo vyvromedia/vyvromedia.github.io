@@ -1,0 +1,47 @@
+VYVRO MEDIA AGENCY - VIDEO LIST (file name = card ID)
+
+v01.mp4 | Thread Ceremony | थ्रेड सेरेमनी (जनेऊ) | Upanayan | 25s | Classic
+v02.mp4 | Mundan Invitation | मुंडन निमंत्रण | Mundan | 40s | Premium
+v03.mp4 | Mundan – Peacock & Ganesh | मुंडन – मोर और गणेश | Mundan | 19s | Classic
+v04.mp4 | Mundan Sanskar – Traditional | मुंडन संस्कार (पारंपरिक) | Mundan | 43s | Premium
+v05.mp4 | Mundan Sanskar – Family | मुण्डन संस्कार – परिवार | Mundan | 67s | Royal
+v06.mp4 | Mundan – Safari Theme | मुंडन – जंगल थीम | Mundan | 35s | Premium
+v07.mp4 | Mundan – With Big Brother | मुंडन – बड़े भाई के साथ | Mundan | 58s | Cinematic
+v08.mp4 | Mundan – Royal Cinematic | मुंडन – रॉयल सिनेमैटिक | Mundan | 62s | Cinematic
+v09.mp4 | Mundan Sanskar – Photo Card | मुंडन संस्कार – फ़ोटो कार्ड | Mundan | 25s | Premium
+v10.mp4 | Mundan – Pink Bunting | मुंडन – गुलाबी बंटिंग | Mundan | 37s | Premium
+v11.mp4 | Mundan – Clouds & Rainbow | मुंडन – बादल और इंद्रधनुष | Mundan | 16s | Classic
+v12.mp4 | Mundan – Little Kanha | मुंडन – नन्हा कान्हा | Mundan | 26s | Classic
+v13.mp4 | Mundan – With Big Brother II | मुंडन – बड़े भाई के साथ (2) | Mundan | 58s | Cinematic
+v14.mp4 | Mundan – Radhe Radhe | मुंडन – राधे राधे | Mundan | 33s | Premium
+v15.mp4 | Bal Krishna Theme Invitation | बाल कृष्ण थीम निमंत्रण | Naamkaran/Baby | 84s | Royal
+v16.mp4 | Mundan & Preetibhoj – Pink | मुंडन एवं प्रीतिभोज – गुलाबी | Mundan | 46s | Cinematic
+v17.mp4 | Mundan – Ganesh Vandana | मुंडन – गणेश वंदना | Mundan | 14s | Classic
+v18.mp4 | Mundan – Photo Portrait | मुंडन – फ़ोटो पोर्ट्रेट | Mundan | 49s | Cinematic
+v19.mp4 | Mundan – Before & After | मुंडन – पहले और बाद | Mundan | 32s | Premium
+v20.mp4 | First Haircut – Cartoon | पहला हेयरकट – कार्टून | Mundan | 31s | Premium
+v21.mp4 | Kuan Pujan Invitation | कुआं पूजन निमंत्रण | Naamkaran/Baby | 35s | Premium
+v22.mp4 | Naamkaran Invitation | नामकरण निमंत्रण | Naamkaran/Baby | 49s | Cinematic
+v23.mp4 | Annaprashan Invitation | अन्नप्राशन निमंत्रण | Naamkaran/Baby | 50s | Cinematic
+v24.mp4 | Ram Mandir Theme – Baby Ceremony | राम मंदिर थीम – शिशु समारोह | Naamkaran/Baby | 52s | Cinematic
+v25.mp4 | Upanayanam Invitation | उपनयन निमंत्रण | Upanayan | 30s | Premium
+v26.mp4 | Yagyopavit – Event Schedule | यज्ञोपवीत – कार्यक्रम सूची | Upanayan | 22s | Classic
+v27.mp4 | Yagyopavit – Mangalik Prasang | यज्ञोपवीत – मांगलिक प्रसंग | Upanayan | 82s | Royal
+v28.mp4 | Upanayanam – Family & Havan | उपनयन – परिवार और हवन | Upanayan | 30s | Premium
+v29.mp4 | Thread Ceremony – Mandala | थ्रेड सेरेमनी – मंडला | Upanayan | 56s | Cinematic
+v30.mp4 | Upanayanam – Family II | उपनयन – परिवार (2) | Upanayan | 30s | Premium
+v31.mp4 | Thread Ceremony – Lotus | थ्रेड सेरेमनी – कमल | Upanayan | 29s | Premium
+v32.mp4 | Upanayanam – Brahmopadesham | उपनयन – ब्रह्मोपदेशम् | Upanayan | 59s | Royal
+v33.mp4 | Thread Ceremony – Mandap | थ्रेड सेरेमनी – मंडप | Upanayan | 44s | Cinematic
+v34.mp4 | Shagun & Mandap | शगुन और मंडप | Upanayan | 49s | Cinematic
+v35.mp4 | Thread Ceremony – Carved Arch | थ्रेड सेरेमनी – नक्काशीदार द्वार | Upanayan | 22s | Classic
+v36.mp4 | Munj Sohala (Marathi) | मुंज सोहळा (मराठी) | Upanayan | 37s | Premium
+v37.mp4 | Upanayanam – Temple Edition | उपनयन – मंदिर संस्करण | Upanayan | 85s | Royal
+v38.mp4 | Mundan Sanskar – Photo Edition | मुंडन संस्कार – फ़ोटो संस्करण | Mundan | 25s | Premium
+v39.mp4 | Naamkaran Samaroh (Marathi) | नामकरण समारोह (मराठी) | Naamkaran/Baby | 45s | Cinematic
+v40.mp4 | Royal Mundan – Rajput Family | रॉयल मुंडन – राजपूत परिवार | Mundan | 76s | Royal
+v41.mp4 | Royal Mundan – Family | रॉयल मुंडन – परिवार | Mundan | 80s | Royal
+v42.mp4 | Shubh Mundan – Mangalik | शुभ मुंडन संस्कार – मांगलिक | Mundan | 52s | Royal
+v43.mp4 | Royal Mundan – Family II | रॉयल मुंडन – परिवार (2) | Mundan | 80s | Royal
+
+Upload all these files into a folder named "videos" next to index.html.
